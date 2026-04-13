@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité — Fiqh Adventures</title>
+  <meta name="description" content="Politique de confidentialité de l'application Fiqh Adventures, conforme au RGPD." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #1a1a2e;
+      --bg2:       #16213e;
+      --bg3:       #0f3460;
+      --gold:      #D4AF37;
+      --white:     #ffffff;
+      --muted:     rgba(255,255,255,0.65);
+      --border:    rgba(212,175,55,0.15);
+      --radius:    10px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    /* ── Nav ── */
+    nav {
+      background: var(--bg2);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: color .15s;
+    }
+
+    nav a:hover, nav a.active { color: var(--gold); }
+    nav .sep { color: rgba(255,255,255,0.2); }
+    nav .home { font-size: 1rem; }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, var(--bg2), var(--bg3));
+      padding: 48px 24px 40px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header .badge {
+      display: inline-block;
+      background: rgba(212,175,55,0.12);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 4px 16px;
+      font-size: 0.75rem;
+      color: var(--gold);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      color: var(--gold);
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    header .meta {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    /* ── Layout ── */
+    .layout {
+      display: flex;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    /* ── TOC ── */
+    .toc {
+      width: 240px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 24px;
+    }
+
+    .toc-title {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .toc ol {
+      list-style: none;
+      padding: 0;
+    }
+
+    .toc li { margin-bottom: 6px; }
+
+    .toc a {
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-decoration: none;
+      display: block;
+      padding: 4px 8px;
+      border-radius: 6px;
+      border-left: 2px solid transparent;
+      transition: all .15s;
+    }
+
+    .toc a:hover {
+      color: var(--white);
+      border-left-color: var(--gold);
+      background: rgba(212,175,55,0.05);
+    }
+
+    @media (max-width: 768px) {
+      .toc { display: none; }
+      .layout { padding: 24px 16px 60px; }
+    }
+
+    /* ── Content ── */
+    .content { flex: 1; min-width: 0; }
+
+    /* ── Sections ── */
+    section {
+      margin-bottom: 48px;
+      scroll-margin-top: 24px;
+    }
+
+    h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.05rem;
+      color: var(--gold);
+      letter-spacing: 0.5px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      background: rgba(212,175,55,0.12);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 9px;
+      font-size: 0.75rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    h3 {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--white);
+      margin: 20px 0 10px;
+    }
+
+    p { color: var(--muted); margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      padding-left: 20px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    ul li, ol li { margin-bottom: 6px; }
+
+    strong { color: var(--white); font-weight: 600; }
+
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Tables ── */
+    .table-wrap { overflow-x: auto; margin-bottom: 16px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    thead th {
+      background: rgba(212,175,55,0.1);
+      color: var(--gold);
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.5px;
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tbody td {
+      padding: 10px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      color: var(--muted);
+      vertical-align: top;
+    }
+
+    tbody tr:hover td { background: rgba(255,255,255,0.02); }
+
+    /* ── Callout ── */
+    .callout {
+      background: rgba(212,175,55,0.07);
+      border: 1px solid rgba(212,175,55,0.2);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+
+    .callout p { margin-bottom: 0; }
+
+    .callout-info {
+      background: rgba(59,130,246,0.07);
+      border-color: rgba(59,130,246,0.3);
+      border-left-color: #3B82F6;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    footer a { color: var(--gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="home" href="index.html">🏠</a>
+    <span class="sep">/</span>
+    <a href="index.html">Fiqh Adventures</a>
+    <span class="sep">/</span>
+    <a href="privacy.html" class="active">Confidentialité</a>
+  </nav>
+
+  <header>
+    <div class="badge">🔒 Données &amp; Vie privée</div>
+    <h1>Politique de confidentialité</h1>
+    <p class="meta">Dernière mise à jour : <strong>10 avril 2026</strong> · Version 1.0</p>
+  </header>
+
+  <div class="layout">
+
+    <!-- TOC -->
+    <aside class="toc">
+      <p class="toc-title">Sommaire</p>
+      <ol>
+        <li><a href="#responsable">1. Responsable du traitement</a></li>
+        <li><a href="#collecte">2. Données collectées</a></li>
+        <li><a href="#finalites">3. Finalités et bases légales</a></li>
+        <li><a href="#conservation">4. Durée de conservation</a></li>
+        <li><a href="#tiers">5. Sous-traitants et tiers</a></li>
+        <li><a href="#transferts">6. Transferts hors UE</a></li>
+        <li><a href="#droits">7. Vos droits</a></li>
+        <li><a href="#securite">8. Sécurité</a></li>
+        <li><a href="#mineurs">9. Mineurs</a></li>
+        <li><a href="#modifications">10. Modifications</a></li>
+        <li><a href="#contact">11. Contact</a></li>
+      </ol>
+    </aside>
+
+    <!-- Content -->
+    <div class="content">
+
+      <div class="callout">
+        <p>La présente politique de confidentialité explique quelles données personnelles <strong>Fiqh Adventures</strong> collecte, pourquoi, et comment vous pouvez exercer vos droits. Elle est rédigée conformément au <strong>Règlement Général sur la Protection des Données (RGPD)</strong> — Règlement UE 2016/679.</p>
+      </div>
+
+      <!-- 1. Responsable -->
+      <section id="responsable">
+        <h2><span class="num">1</span> Responsable du traitement</h2>
+        <p>Le responsable du traitement des données collectées via l'application <strong>Fiqh Adventures</strong> est :</p>
+        <ul>
+          <li><strong>Nom / Raison sociale :</strong> [VOTRE NOM OU SOCIÉTÉ]</li>
+          <li><strong>Adresse :</strong> [VOTRE ADRESSE]</li>
+          <li><strong>Email de contact :</strong> <a href="mailto:fiqh.adventures@gmail.com">fiqh.adventures@gmail.com</a></li>
+        </ul>
+        <p>Si vous avez des questions relatives à la présente politique ou à la protection de vos données, vous pouvez nous contacter à l'adresse indiquée ci-dessus.</p>
+      </section>
+
+      <!-- 2. Données collectées -->
+      <section id="collecte">
+        <h2><span class="num">2</span> Données collectées</h2>
+
+        <h3>2.1 Données d'identification et de compte</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Donnée</th><th>Description</th><th>Source</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Adresse e-mail</strong></td><td>Identifiant de connexion</td><td>Saisie directe ou OAuth</td></tr>
+              <tr><td><strong>Nom d'utilisateur</strong></td><td>Pseudonyme affiché dans l'app</td><td>Saisie directe ou OAuth</td></tr>
+              <tr><td><strong>Photo de profil</strong></td><td>URL de l'avatar (optionnel)</td><td>Google / Apple (OAuth)</td></tr>
+              <tr><td><strong>Identifiant unique</strong></td><td>UUID Supabase (non public)</td><td>Généré automatiquement</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>2.2 Données de progression pédagogique</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Donnée</th><th>Description</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>École juridique (Madhhab)</strong></td><td>Hanafi, Maliki, Shafi'i ou Hanbali — résultat du quiz d'orientation</td></tr>
+              <tr><td><strong>Niveau et points</strong></td><td>Progression dans l'application (niveaux 1–12)</td></tr>
+              <tr><td><strong>Historique des cours</strong></td><td>Cours commencés, en cours et terminés</td></tr>
+              <tr><td><strong>Historique des examens</strong></td><td>Résultats et tentatives d'examens</td></tr>
+              <tr><td><strong>Objectifs et défis</strong></td><td>Progression dans les défis quotidiens</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>2.3 Données de jeu</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Donnée</th><th>Description</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Collection de cartes</strong></td><td>Cartes possédées (Savants, Asmaa...)</td></tr>
+              <tr><td><strong>Progression du village</strong></td><td>État du village stratégique</td></tr>
+              <tr><td><strong>Historique des parties</strong></td><td>Parties jouées, résultats, adversaires</td></tr>
+              <tr><td><strong>Invitations de jeu</strong></td><td>Invitations envoyées et reçues</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>2.4 Données d'achat</h3>
+        <p>Si vous souscrivez à <strong>Fiqh Adventures Pro</strong>, les données d'achat (identifiant d'abonnement, date d'expiration, type de produit) sont traitées par <strong>RevenueCat</strong>. Nous n'avons jamais accès à vos informations bancaires ou de carte de crédit.</p>
+
+        <h3>2.5 Données techniques</h3>
+        <p>Supabase collecte automatiquement certaines données techniques liées à l'utilisation de l'API (adresses IP, logs de connexion, horodatages). Ces données sont utilisées exclusivement pour la sécurité et la performance du service.</p>
+
+        <div class="callout callout-info">
+          <p>Nous ne collectons <strong>aucune donnée de localisation GPS</strong>, aucune donnée biométrique, et nous ne faisons <strong>aucun suivi publicitaire</strong> ni profilage à des fins commerciales.</p>
+        </div>
+      </section>
+
+      <!-- 3. Finalités -->
+      <section id="finalites">
+        <h2><span class="num">3</span> Finalités et bases légales</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Finalité</th><th>Base légale (RGPD)</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Création et gestion du compte utilisateur</td>
+                <td>Exécution du contrat (Art. 6.1.b)</td>
+              </tr>
+              <tr>
+                <td>Authentification (email, Google, Apple)</td>
+                <td>Exécution du contrat (Art. 6.1.b)</td>
+              </tr>
+              <tr>
+                <td>Sauvegarde et synchronisation de la progression</td>
+                <td>Exécution du contrat (Art. 6.1.b)</td>
+              </tr>
+              <tr>
+                <td>Gestion des abonnements et achats in-app</td>
+                <td>Exécution du contrat (Art. 6.1.b)</td>
+              </tr>
+              <tr>
+                <td>Fonctionnement du multijoueur (invitations, parties)</td>
+                <td>Exécution du contrat (Art. 6.1.b)</td>
+              </tr>
+              <tr>
+                <td>Amélioration du service et détection d'anomalies</td>
+                <td>Intérêt légitime (Art. 6.1.f)</td>
+              </tr>
+              <tr>
+                <td>Respect des obligations légales (fiscales, comptables)</td>
+                <td>Obligation légale (Art. 6.1.c)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. Conservation -->
+      <section id="conservation">
+        <h2><span class="num">4</span> Durée de conservation</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Catégorie de données</th><th>Durée de conservation</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Données de compte (email, pseudo)</td><td>Durée du compte + 30 jours après suppression</td></tr>
+              <tr><td>Données de progression pédagogique</td><td>Durée du compte actif</td></tr>
+              <tr><td>Données de jeu (cartes, parties)</td><td>Durée du compte actif</td></tr>
+              <tr><td>Données d'achat (RevenueCat)</td><td>10 ans (obligation comptable)</td></tr>
+              <tr><td>Logs techniques (Supabase)</td><td>90 jours maximum</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>À l'expiration de ces durées, les données sont supprimées ou anonymisées de façon irréversible.</p>
+      </section>
+
+      <!-- 5. Sous-traitants -->
+      <section id="tiers">
+        <h2><span class="num">5</span> Sous-traitants et tiers</h2>
+        <p>Nous faisons appel aux prestataires suivants, chacun étant soumis à sa propre politique de confidentialité :</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Prestataire</th><th>Rôle</th><th>Données transmises</th><th>Politique</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Supabase</strong></td>
+                <td>Base de données, authentification, stockage</td>
+                <td>Toutes les données de compte et de progression</td>
+                <td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></td>
+              </tr>
+              <tr>
+                <td><strong>Google (Sign-In)</strong></td>
+                <td>Authentification OAuth</td>
+                <td>Email, nom, photo de profil (si connexion Google)</td>
+                <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
+              </tr>
+              <tr>
+                <td><strong>Apple (Sign in with Apple)</strong></td>
+                <td>Authentification OAuth</td>
+                <td>Email (ou email relayé), nom (si connexion Apple)</td>
+                <td><a href="https://www.apple.com/legal/privacy/fr-ww/" target="_blank" rel="noopener">apple.com/legal/privacy</a></td>
+              </tr>
+              <tr>
+                <td><strong>RevenueCat</strong></td>
+                <td>Gestion des abonnements et achats in-app</td>
+                <td>Identifiant utilisateur, historique d'achats</td>
+                <td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></td>
+              </tr>
+              <tr>
+                <td><strong>Apple App Store</strong></td>
+                <td>Distribution iOS, traitement des paiements</td>
+                <td>Données de paiement (directement par Apple)</td>
+                <td><a href="https://www.apple.com/legal/privacy/fr-ww/" target="_blank" rel="noopener">apple.com/legal/privacy</a></td>
+              </tr>
+              <tr>
+                <td><strong>Google Play Store</strong></td>
+                <td>Distribution Android, traitement des paiements</td>
+                <td>Données de paiement (directement par Google)</td>
+                <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Nous ne vendons, ne louons et ne partageons vos données personnelles avec aucun tiers à des fins publicitaires ou commerciales.</p>
+      </section>
+
+      <!-- 6. Transferts -->
+      <section id="transferts">
+        <h2><span class="num">6</span> Transferts hors Union Européenne</h2>
+        <p>Certains de nos sous-traitants, notamment Supabase et RevenueCat, sont des sociétés américaines. Les transferts de données vers les États-Unis sont encadrés par les garanties appropriées prévues par le RGPD :</p>
+        <ul>
+          <li>Clauses contractuelles types (CCT) de la Commission européenne</li>
+          <li>Certification au <em>EU-U.S. Data Privacy Framework</em> le cas échéant</li>
+        </ul>
+        <p>Vous pouvez obtenir des informations sur ces garanties en nous contactant.</p>
+      </section>
+
+      <!-- 7. Droits -->
+      <section id="droits">
+        <h2><span class="num">7</span> Vos droits</h2>
+        <p>Conformément au RGPD (Articles 15 à 22), vous disposez des droits suivants :</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Droit</th><th>Ce que vous pouvez faire</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Accès</strong> (Art. 15)</td><td>Obtenir une copie de toutes les données vous concernant</td></tr>
+              <tr><td><strong>Rectification</strong> (Art. 16)</td><td>Corriger des données inexactes ou incomplètes</td></tr>
+              <tr><td><strong>Effacement</strong> (Art. 17)</td><td>Demander la suppression de votre compte et de vos données</td></tr>
+              <tr><td><strong>Limitation</strong> (Art. 18)</td><td>Suspendre temporairement le traitement de vos données</td></tr>
+              <tr><td><strong>Portabilité</strong> (Art. 20)</td><td>Recevoir vos données dans un format structuré et lisible par machine</td></tr>
+              <tr><td><strong>Opposition</strong> (Art. 21)</td><td>Vous opposer au traitement fondé sur l'intérêt légitime</td></tr>
+              <tr><td><strong>Retrait du consentement</strong></td><td>Retirer votre consentement à tout moment, sans rétroactivité</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Comment exercer vos droits</h3>
+        <p>Envoyez votre demande par e-mail à <a href="mailto:fiqh.adventures@gmail.com">fiqh.adventures@gmail.com</a> en précisant votre nom d'utilisateur et le droit que vous souhaitez exercer. Nous répondons dans un délai maximum de <strong>30 jours</strong>.</p>
+
+        <div class="callout">
+          <p><strong>Suppression du compte :</strong> vous pouvez supprimer votre compte directement depuis les paramètres de l'application. Cette action entraîne la suppression définitive de toutes vos données de progression dans un délai de 30 jours.</p>
+        </div>
+
+        <h3>Réclamation auprès d'une autorité de contrôle</h3>
+        <p>Si vous estimez que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de l'autorité de protection des données de votre pays, notamment la <strong>CNIL</strong> (France) : <a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>.</p>
+      </section>
+
+      <!-- 8. Sécurité -->
+      <section id="securite">
+        <h2><span class="num">8</span> Sécurité</h2>
+        <p>Nous mettons en œuvre des mesures techniques et organisationnelles adaptées pour protéger vos données contre tout accès non autorisé, divulgation, altération ou destruction :</p>
+        <ul>
+          <li>Chiffrement des communications (TLS/HTTPS)</li>
+          <li>Authentification sécurisée via Supabase Auth (hachage des mots de passe)</li>
+          <li>Accès aux données limité par des politiques de sécurité au niveau des lignes (Row Level Security — RLS) dans Supabase</li>
+          <li>Tokens d'accès à durée de vie limitée avec renouvellement automatique</li>
+          <li>Journalisation des accès anormaux</li>
+        </ul>
+        <p>En cas de violation de données susceptible d'engendrer un risque pour vos droits et libertés, nous nous engageons à notifier l'autorité compétente dans les 72 heures, et vous-même dans les meilleurs délais si le risque est élevé.</p>
+      </section>
+
+      <!-- 9. Mineurs -->
+      <section id="mineurs">
+        <h2><span class="num">9</span> Mineurs</h2>
+        <p>L'application Fiqh Adventures est accessible à tous les publics. Cependant, la création d'un compte est conditionnée à l'âge minimum requis pour consentir au traitement de données personnelles dans le pays de résidence de l'utilisateur (<strong>15 ans en France</strong>, 13 ans dans de nombreux pays anglophones, 16 ans dans certains pays de l'UE).</p>
+        <p>Si vous êtes mineur, la création d'un compte nécessite le consentement d'un parent ou tuteur légal. Si vous êtes parent et pensez que votre enfant nous a communiqué des données sans votre accord, contactez-nous pour en demander la suppression.</p>
+      </section>
+
+      <!-- 10. Modifications -->
+      <section id="modifications">
+        <h2><span class="num">10</span> Modifications de la politique</h2>
+        <p>Nous pouvons modifier la présente politique à tout moment. En cas de modification substantielle, vous serez informé par une notification dans l'application ou par e-mail au moins <strong>30 jours avant</strong> l'entrée en vigueur des changements.</p>
+        <p>La date de la dernière mise à jour est toujours indiquée en haut de ce document. Votre utilisation continue de l'application après notification vaut acceptation des modifications.</p>
+      </section>
+
+      <!-- 11. Contact -->
+      <section id="contact">
+        <h2><span class="num">11</span> Contact</h2>
+        <p>Pour toute question relative à la protection de vos données personnelles :</p>
+        <ul>
+          <li><strong>Email :</strong> <a href="mailto:fiqh.adventures@gmail.com">fiqh.adventures@gmail.com</a></li>
+          <li><strong>Courrier :</strong> [VOTRE NOM / SOCIÉTÉ], [VOTRE ADRESSE]</li>
+        </ul>
+        <p>Nous nous engageons à traiter votre demande dans un délai de 30 jours ouvrés.</p>
+      </section>
+
+    </div><!-- .content -->
+  </div><!-- .layout -->
+
+  <footer>
+    <p>
+      © 2026 Fiqh Adventures ·
+      <a href="index.html">Accueil</a> ·
+      <a href="privacy.html">Confidentialité</a> ·
+      <a href="terms.html">Conditions d'utilisation</a> ·
+      <a href="mailto:fiqh.adventures@gmail.com">Contact</a>
+    </p>
+    <p style="margin-top:8px;color:rgba(255,255,255,0.35)">Version 1.0 — 10 avril 2026</p>
+  </footer>
+
+</body>
+</html>
