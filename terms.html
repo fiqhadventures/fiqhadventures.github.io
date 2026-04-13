@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conditions d'utilisation — Fiqh Adventures</title>
+  <meta name="description" content="Conditions générales d'utilisation de l'application Fiqh Adventures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #1a1a2e;
+      --bg2:       #16213e;
+      --bg3:       #0f3460;
+      --gold:      #D4AF37;
+      --white:     #ffffff;
+      --muted:     rgba(255,255,255,0.65);
+      --border:    rgba(212,175,55,0.15);
+      --radius:    10px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    /* ── Nav ── */
+    nav {
+      background: var(--bg2);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: color .15s;
+    }
+
+    nav a:hover, nav a.active { color: var(--gold); }
+    nav .sep { color: rgba(255,255,255,0.2); }
+    nav .home { font-size: 1rem; }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, var(--bg2), var(--bg3));
+      padding: 48px 24px 40px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header .badge {
+      display: inline-block;
+      background: rgba(212,175,55,0.12);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 4px 16px;
+      font-size: 0.75rem;
+      color: var(--gold);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      color: var(--gold);
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    header .meta { color: var(--muted); font-size: 0.85rem; }
+
+    /* ── Layout ── */
+    .layout {
+      display: flex;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    /* ── TOC ── */
+    .toc {
+      width: 240px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 24px;
+    }
+
+    .toc-title {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .toc ol { list-style: none; padding: 0; }
+    .toc li { margin-bottom: 6px; }
+
+    .toc a {
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-decoration: none;
+      display: block;
+      padding: 4px 8px;
+      border-radius: 6px;
+      border-left: 2px solid transparent;
+      transition: all .15s;
+    }
+
+    .toc a:hover {
+      color: var(--white);
+      border-left-color: var(--gold);
+      background: rgba(212,175,55,0.05);
+    }
+
+    @media (max-width: 768px) {
+      .toc { display: none; }
+      .layout { padding: 24px 16px 60px; }
+    }
+
+    /* ── Content ── */
+    .content { flex: 1; min-width: 0; }
+
+    section {
+      margin-bottom: 48px;
+      scroll-margin-top: 24px;
+    }
+
+    h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.05rem;
+      color: var(--gold);
+      letter-spacing: 0.5px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      background: rgba(212,175,55,0.12);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 9px;
+      font-size: 0.75rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    h3 {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--white);
+      margin: 20px 0 10px;
+    }
+
+    p { color: var(--muted); margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      padding-left: 20px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    ul li, ol li { margin-bottom: 6px; }
+
+    strong { color: var(--white); font-weight: 600; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Table ── */
+    .table-wrap { overflow-x: auto; margin-bottom: 16px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    thead th {
+      background: rgba(212,175,55,0.1);
+      color: var(--gold);
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.5px;
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tbody td {
+      padding: 10px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      color: var(--muted);
+      vertical-align: top;
+    }
+
+    tbody tr:hover td { background: rgba(255,255,255,0.02); }
+
+    /* ── Callout ── */
+    .callout {
+      background: rgba(212,175,55,0.07);
+      border: 1px solid rgba(212,175,55,0.2);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+
+    .callout p { margin-bottom: 0; }
+
+    .callout-warn {
+      background: rgba(239,68,68,0.07);
+      border-color: rgba(239,68,68,0.3);
+      border-left-color: #EF4444;
+    }
+
+    .callout-info {
+      background: rgba(59,130,246,0.07);
+      border-color: rgba(59,130,246,0.3);
+      border-left-color: #3B82F6;
+    }
+
+    /* ── Pro badge ── */
+    .pro-badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--bg);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      padding: 2px 8px;
+      border-radius: 10px;
+      vertical-align: middle;
+      margin-left: 6px;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    footer a { color: var(--gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="home" href="index.html">🏠</a>
+    <span class="sep">/</span>
+    <a href="index.html">Fiqh Adventures</a>
+    <span class="sep">/</span>
+    <a href="terms.html" class="active">Conditions d'utilisation</a>
+  </nav>
+
+  <header>
+    <div class="badge">📜 Conditions générales</div>
+    <h1>Conditions d'utilisation</h1>
+    <p class="meta">Dernière mise à jour : <strong>10 avril 2026</strong> · Version 1.0</p>
+  </header>
+
+  <div class="layout">
+
+    <!-- TOC -->
+    <aside class="toc">
+      <p class="toc-title">Sommaire</p>
+      <ol>
+        <li><a href="#acceptation">1. Acceptation</a></li>
+        <li><a href="#service">2. Description du service</a></li>
+        <li><a href="#compte">3. Compte utilisateur</a></li>
+        <li><a href="#abonnements">4. Abonnements et achats</a></li>
+        <li><a href="#utilisation">5. Règles d'utilisation</a></li>
+        <li><a href="#contenu">6. Contenu et propriété intellectuelle</a></li>
+        <li><a href="#donnees">7. Données personnelles</a></li>
+        <li><a href="#disponibilite">8. Disponibilité du service</a></li>
+        <li><a href="#responsabilite">9. Limitation de responsabilité</a></li>
+        <li><a href="#resiliation">10. Résiliation</a></li>
+        <li><a href="#modifications">11. Modifications</a></li>
+        <li><a href="#loi">12. Loi applicable</a></li>
+        <li><a href="#contact">13. Contact</a></li>
+      </ol>
+    </aside>
+
+    <!-- Content -->
+    <div class="content">
+
+      <div class="callout">
+        <p>En téléchargeant, installant ou utilisant l'application <strong>Fiqh Adventures</strong>, vous acceptez les présentes conditions d'utilisation dans leur intégralité. Si vous n'acceptez pas ces conditions, vous ne devez pas utiliser l'application.</p>
+      </div>
+
+      <!-- 1. Acceptation -->
+      <section id="acceptation">
+        <h2><span class="num">1</span> Acceptation des conditions</h2>
+        <p>Les présentes Conditions générales d'utilisation (« CGU ») régissent l'accès et l'utilisation de l'application mobile <strong>Fiqh Adventures</strong> (« l'Application »), éditée par <strong>[VOTRE NOM / SOCIÉTÉ]</strong> (« nous », « l'Éditeur »).</p>
+        <p>Ces CGU constituent un accord juridiquement contraignant entre vous (« l'Utilisateur ») et l'Éditeur. En utilisant l'Application, vous déclarez avoir la capacité juridique de conclure un contrat ou, si vous êtes mineur, avoir obtenu le consentement de votre parent ou tuteur légal.</p>
+      </section>
+
+      <!-- 2. Service -->
+      <section id="service">
+        <h2><span class="num">2</span> Description du service</h2>
+        <p>Fiqh Adventures est une application éducative gamifiée dédiée à l'apprentissage de la <strong>jurisprudence islamique (fiqh)</strong>. Elle propose :</p>
+        <ul>
+          <li><strong>Cours progressifs</strong> sur 12 niveaux, organisés selon les quatre écoles juridiques (Hanafi, Maliki, Shafi'i, Hanbali)</li>
+          <li><strong>Examens</strong> pour valider les connaissances acquises</li>
+          <li><strong>Quiz d'orientation</strong> pour déterminer l'école juridique la plus adaptée à l'utilisateur</li>
+          <li><strong>Cartes de collection</strong> représentant des savants, des noms divins (Asmaa) et d'autres thématiques islamiques</li>
+          <li><strong>Jeu de village stratégique</strong> lié à la progression pédagogique</li>
+          <li><strong>Mode multijoueur</strong> permettant d'affronter d'autres utilisateurs</li>
+          <li><strong>Mode aventure</strong> sur une carte interactive</li>
+          <li><strong>Objectifs et défis</strong> quotidiens et par niveau</li>
+          <li><strong>Système de points et de niveaux</strong> récompensant la progression</li>
+        </ul>
+        <p>L'Application est disponible en <strong>français</strong> et en <strong>anglais</strong> sur iOS et Android.</p>
+
+        <h3>Offre gratuite et offre Pro</h3>
+        <p>L'Application est disponible en accès gratuit avec des fonctionnalités de base. L'offre <strong>Fiqh Adventures Pro</strong> <span class="pro-badge">PRO</span> débloque l'accès à l'intégralité du contenu et à toutes les fonctionnalités avancées.</p>
+      </section>
+
+      <!-- 3. Compte -->
+      <section id="compte">
+        <h2><span class="num">3</span> Compte utilisateur</h2>
+
+        <h3>3.1 Création du compte</h3>
+        <p>La création d'un compte est nécessaire pour accéder aux fonctionnalités personnalisées de l'Application. Vous pouvez vous inscrire via :</p>
+        <ul>
+          <li>Une adresse e-mail et un mot de passe</li>
+          <li>Google Sign-In</li>
+          <li>Sign in with Apple (iOS uniquement)</li>
+        </ul>
+        <p>Vous vous engagez à fournir des informations exactes, complètes et à les maintenir à jour. Votre nom d'utilisateur doit être unique, ne pas usurper l'identité d'une autre personne et respecter les présentes CGU.</p>
+
+        <h3>3.2 Sécurité du compte</h3>
+        <p>Vous êtes responsable de la confidentialité de vos identifiants de connexion et de toutes les activités effectuées depuis votre compte. En cas de suspicion d'accès non autorisé, vous devez nous en informer immédiatement à l'adresse <a href="mailto:fiqh.adventures@gmail.com">fiqh.adventures@gmail.com</a>.</p>
+
+        <h3>3.3 Âge minimum</h3>
+        <p>L'utilisation de l'Application avec un compte est soumise à l'âge minimum requis dans votre pays pour consentir au traitement de données personnelles (15 ans en France, 13 ans dans de nombreux pays). En dessous de cet âge, le consentement d'un parent ou tuteur est requis.</p>
+
+        <h3>3.4 Un compte par utilisateur</h3>
+        <p>Chaque utilisateur ne peut posséder qu'un seul compte. La création de comptes multiples en vue de contourner des restrictions ou d'obtenir des avantages indus est interdite.</p>
+      </section>
+
+      <!-- 4. Abonnements -->
+      <section id="abonnements">
+        <h2><span class="num">4</span> Abonnements et achats in-app</h2>
+
+        <h3>4.1 Offres disponibles</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Offre</th><th>Durée</th><th>Renouvellement</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Mensuel</strong></td><td>1 mois</td><td>Automatique</td></tr>
+              <tr><td><strong>Annuel</strong></td><td>12 mois</td><td>Automatique</td></tr>
+              <tr><td><strong>À vie (Lifetime)</strong></td><td>Illimité</td><td>Paiement unique</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Les prix sont affichés dans votre devise locale au moment de l'achat et peuvent varier selon votre pays de résidence.</p>
+
+        <h3>4.2 Paiement et facturation</h3>
+        <p>Les paiements sont traités exclusivement par <strong>Apple App Store</strong> (iOS) ou <strong>Google Play Store</strong> (Android), selon la plateforme sur laquelle vous utilisez l'Application. Nous n'avons à aucun moment accès à vos coordonnées bancaires.</p>
+        <p>La facturation est effectuée au moment de la confirmation de l'achat. Pour les abonnements avec renouvellement automatique, le paiement est débité dans les 24 heures précédant l'expiration de la période en cours.</p>
+
+        <h3>4.3 Renouvellement automatique et annulation</h3>
+        <p>Les abonnements mensuels et annuels se renouvellent automatiquement, sauf annulation au moins <strong>24 heures avant</strong> la fin de la période en cours. Pour annuler :</p>
+        <ul>
+          <li><strong>iOS :</strong> Réglages → [Votre Nom] → Abonnements</li>
+          <li><strong>Android :</strong> Google Play Store → Abonnements</li>
+          <li><strong>Depuis l'app :</strong> Profil → Gérer mon abonnement</li>
+        </ul>
+        <p>L'annulation prend effet à la fin de la période payée en cours. L'accès Pro reste actif jusqu'à cette date.</p>
+
+        <h3>4.4 Offre à vie (Lifetime)</h3>
+        <p>L'achat de l'offre à vie confère un accès illimité à Fiqh Adventures Pro <strong>dans la version actuelle de l'Application</strong>. En cas de refonte majeure impliquant une nouvelle application distincte, nous nous engageons à proposer des conditions préférentielles aux détenteurs de l'offre à vie.</p>
+
+        <h3>4.5 Politique de remboursement</h3>
+        <p>Les remboursements sont soumis à la politique de l'App Store (Apple) ou du Google Play Store. En général :</p>
+        <ul>
+          <li><strong>Apple :</strong> Remboursement possible via <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> dans les 90 jours suivant l'achat.</li>
+          <li><strong>Google :</strong> Remboursement possible dans les 48 heures suivant l'achat pour les abonnements.</li>
+        </ul>
+        <p>Vous pouvez également nous contacter pour toute demande de remboursement exceptionnelle à l'adresse <a href="mailto:fiqh.adventures@gmail.com">fiqh.adventures@gmail.com</a>.</p>
+
+        <h3>4.6 Restauration des achats</h3>
+        <p>En cas de changement d'appareil ou de réinstallation, vous pouvez restaurer vos achats depuis l'Application via l'option « Restaurer mes achats » disponible dans l'écran d'abonnement. Connectez-vous avec le même compte Apple ou Google que lors de l'achat initial.</p>
+
+        <div class="callout callout-info">
+          <p><strong>Essai gratuit :</strong> Si une période d'essai gratuit est proposée, elle ne peut être utilisée qu'une seule fois par identifiant Apple/Google. Aucun montant ne sera débité pendant la période d'essai.</p>
+        </div>
+      </section>
+
+      <!-- 5. Règles d'utilisation -->
+      <section id="utilisation">
+        <h2><span class="num">5</span> Règles d'utilisation</h2>
+
+        <h3>5.1 Utilisation autorisée</h3>
+        <p>L'Application est fournie à des fins éducatives personnelles et non commerciales. Vous vous engagez à l'utiliser de manière licite, dans le respect des présentes CGU et de la législation applicable.</p>
+
+        <h3>5.2 Comportements interdits</h3>
+        <p>Il est strictement interdit de :</p>
+        <ul>
+          <li>Tricher, utiliser des robots, scripts ou tout mécanisme automatisé pour obtenir des avantages dans les jeux ou les classements</li>
+          <li>Créer de faux comptes ou usurper l'identité d'autres utilisateurs</li>
+          <li>Tenter d'accéder au code source, de décompiler ou de désassembler l'Application</li>
+          <li>Exploiter des failles ou vulnérabilités de l'Application</li>
+          <li>Harceler, menacer ou insulter d'autres utilisateurs via les fonctionnalités de jeu</li>
+          <li>Diffuser des contenus illicites, offensants, discriminatoires ou contraires à l'éthique islamique</li>
+          <li>Contourner les mécanismes de protection ou les restrictions d'accès au contenu Pro</li>
+          <li>Utiliser l'Application à des fins commerciales sans autorisation écrite préalable</li>
+        </ul>
+
+        <div class="callout callout-warn">
+          <p>Tout manquement à ces règles peut entraîner la <strong>suspension ou suppression immédiate</strong> du compte, sans préavis et sans remboursement.</p>
+        </div>
+      </section>
+
+      <!-- 6. PI -->
+      <section id="contenu">
+        <h2><span class="num">6</span> Contenu et propriété intellectuelle</h2>
+
+        <h3>6.1 Propriété de l'Éditeur</h3>
+        <p>L'ensemble des éléments composant l'Application — notamment le code source, le design, les graphismes, les cartes, les cours, les textes, les images, les sons, les marques et logos — est la propriété exclusive de l'Éditeur ou fait l'objet de licences dûment accordées.</p>
+        <p>Toute reproduction, représentation, modification, distribution ou exploitation totale ou partielle de ces éléments sans autorisation écrite préalable est strictement interdite et constitue une contrefaçon.</p>
+
+        <h3>6.2 Contenu islamique</h3>
+        <p>Les contenus islamiques (textes du Coran, hadiths, rulings jurisprudentiels) sont reproduits à des fins purement éducatives, avec le plus grand soin apporté à leur exactitude. En cas d'erreur ou d'inexactitude détectée, nous vous invitons à nous le signaler à l'adresse <a href="mailto:fiqh.adventures@gmail.com">fiqh.adventures@gmail.com</a>.</p>
+
+        <h3>6.3 Contenu généré par l'utilisateur</h3>
+        <p>L'Application ne permet pas actuellement à l'utilisateur de publier du contenu visible par d'autres. Les données de progression et de jeu restent privées.</p>
+
+        <h3>6.4 Licence d'utilisation</h3>
+        <p>L'Éditeur vous accorde une licence personnelle, non exclusive, non transférable et révocable pour utiliser l'Application conformément aux présentes CGU. Cette licence ne constitue pas un transfert de propriété.</p>
+      </section>
+
+      <!-- 7. Données -->
+      <section id="donnees">
+        <h2><span class="num">7</span> Données personnelles</h2>
+        <p>Le traitement de vos données personnelles est régi par notre <a href="privacy.html">Politique de confidentialité</a>, qui fait partie intégrante des présentes CGU. En acceptant ces CGU, vous reconnaissez avoir pris connaissance de cette politique.</p>
+      </section>
+
+      <!-- 8. Disponibilité -->
+      <section id="disponibilite">
+        <h2><span class="num">8</span> Disponibilité du service</h2>
+        <p>Nous nous efforçons de maintenir l'Application disponible en permanence. Toutefois, nous ne pouvons garantir une disponibilité ininterrompue en raison notamment :</p>
+        <ul>
+          <li>De maintenances programmées ou d'urgence</li>
+          <li>De pannes des infrastructures tierces (Supabase, RevenueCat, App Stores)</li>
+          <li>De circonstances exceptionnelles ou de force majeure</li>
+        </ul>
+        <p>Nous nous réservons le droit de modifier, suspendre ou interrompre tout ou partie des fonctionnalités de l'Application à tout moment, notamment pour des raisons techniques, légales ou commerciales.</p>
+        <p>En cas de suspension prolongée (plus de 30 jours), les utilisateurs ayant un abonnement actif seront informés et pourront demander un remboursement prorata temporis.</p>
+      </section>
+
+      <!-- 9. Responsabilité -->
+      <section id="responsabilite">
+        <h2><span class="num">9</span> Limitation de responsabilité</h2>
+
+        <h3>9.1 Nature éducative</h3>
+        <p>L'Application est un outil éducatif à vocation pédagogique et ludique. Les contenus islamiques proposés sont fournis à titre informatif et ne constituent en aucun cas des fatwas ou des avis juridiques religieux officiels. Pour toute question de jurisprudence islamique, consultez un savant qualifié (<em>alim</em>).</p>
+
+        <h3>9.2 Garanties</h3>
+        <p>L'Application est fournie « en l'état » (<em>as is</em>). Dans les limites permises par la loi applicable, nous excluons toute garantie implicite de qualité marchande, d'adéquation à un usage particulier ou d'absence de contrefaçon.</p>
+
+        <h3>9.3 Limitation des dommages</h3>
+        <p>Dans les limites permises par la loi applicable, notre responsabilité totale envers vous pour tout dommage résultant de l'utilisation de l'Application ne pourra excéder <strong>le montant payé par vous au cours des 12 derniers mois</strong> pour l'utilisation de l'Application, ou 50 € si vous n'avez effectué aucun paiement.</p>
+        <p>Nous ne sommes pas responsables des dommages indirects, accessoires, spéciaux, exemplaires ou punitifs, notamment la perte de données, la perte de revenus ou la perte de profits.</p>
+
+        <h3>9.4 Liens tiers</h3>
+        <p>L'Application peut contenir des liens vers des sites ou services tiers. Nous n'exerçons aucun contrôle sur ces ressources et déclinons toute responsabilité quant à leur contenu.</p>
+      </section>
+
+      <!-- 10. Résiliation -->
+      <section id="resiliation">
+        <h2><span class="num">10</span> Résiliation</h2>
+
+        <h3>10.1 Par l'Utilisateur</h3>
+        <p>Vous pouvez supprimer votre compte à tout moment depuis les paramètres de l'Application. La suppression entraîne :</p>
+        <ul>
+          <li>La perte définitive et irréversible de toutes vos données de progression, cartes et historique de jeu</li>
+          <li>L'annulation de votre abonnement (sans remboursement des montants déjà payés)</li>
+          <li>La suppression de vos données personnelles conformément à notre <a href="privacy.html">Politique de confidentialité</a></li>
+        </ul>
+
+        <h3>10.2 Par l'Éditeur</h3>
+        <p>Nous nous réservons le droit de suspendre ou supprimer votre compte sans préavis en cas de :</p>
+        <ul>
+          <li>Violation des présentes CGU</li>
+          <li>Comportement frauduleux ou abusif</li>
+          <li>Utilisation portant atteinte aux droits de tiers ou à l'intégrité du service</li>
+          <li>Demande d'une autorité judiciaire ou administrative compétente</li>
+        </ul>
+        <p>En cas de résiliation pour cause de violation grave, aucun remboursement ne sera effectué.</p>
+      </section>
+
+      <!-- 11. Modifications -->
+      <section id="modifications">
+        <h2><span class="num">11</span> Modifications des CGU</h2>
+        <p>Nous nous réservons le droit de modifier les présentes CGU à tout moment. En cas de modification substantielle, vous serez informé par une notification dans l'Application ou par e-mail au moins <strong>30 jours avant</strong> l'entrée en vigueur des changements.</p>
+        <p>Votre utilisation continue de l'Application après ce délai vaut acceptation des nouvelles conditions. Si vous n'acceptez pas les modifications, vous devez cesser d'utiliser l'Application et supprimer votre compte.</p>
+      </section>
+
+      <!-- 12. Loi applicable -->
+      <section id="loi">
+        <h2><span class="num">12</span> Loi applicable et juridiction</h2>
+        <p>Les présentes CGU sont régies par le <strong>droit français</strong>. En cas de litige relatif à leur interprétation ou à leur exécution, et à défaut de résolution amiable dans un délai de 60 jours, les tribunaux compétents seront ceux du ressort du siège social de l'Éditeur.</p>
+
+        <h3>Médiation</h3>
+        <p>Conformément à l'article L.612-1 du Code de la consommation, vous avez le droit de recourir gratuitement à un médiateur de la consommation en vue de la résolution amiable d'un litige. Pour les résidents de l'UE, la plateforme européenne de règlement des litiges en ligne est disponible à l'adresse : <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a>.</p>
+      </section>
+
+      <!-- 13. Contact -->
+      <section id="contact">
+        <h2><span class="num">13</span> Contact</h2>
+        <p>Pour toute question relative aux présentes CGU ou à l'utilisation de l'Application :</p>
+        <ul>
+          <li><strong>Email :</strong> <a href="mailto:fiqh.adventures@gmail.com">fiqh.adventures@gmail.com</a></li>
+          <li><strong>Courrier :</strong> [VOTRE NOM / SOCIÉTÉ], [VOTRE ADRESSE]</li>
+        </ul>
+        <p>Pour les demandes relatives à vos données personnelles, référez-vous à la section « Vos droits » de notre <a href="privacy.html">Politique de confidentialité</a>.</p>
+      </section>
+
+    </div><!-- .content -->
+  </div><!-- .layout -->
+
+  <footer>
+    <p>
+      © 2026 Fiqh Adventures ·
+      <a href="index.html">Accueil</a> ·
+      <a href="privacy.html">Confidentialité</a> ·
+      <a href="terms.html">Conditions d'utilisation</a> ·
+      <a href="mailto:fiqh.adventures@gmail.com">Contact</a>
+    </p>
+    <p style="margin-top:8px;color:rgba(255,255,255,0.35)">Version 1.0 — 10 avril 2026</p>
+  </footer>
+
+</body>
+</html>
